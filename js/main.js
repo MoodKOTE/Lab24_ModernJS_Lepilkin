@@ -49,16 +49,77 @@
 // console.log();
 // printUser(user);
 
-const product = {
-    name: "banana",
-    price: 50,
-    category: "fruits",
-    inStock: true,
-};
-function printProduct({name, price, category, inStock}){
-    console.log(`Название продукта: ${name}`);
-    console.log(`Цена: ${price}`);
-    console.log(`Категория: ${category}`);
-    console.log(`В наличии: ${inStock}`);
+// const product = {
+//     name: "banana",
+//     price: 50,
+//     category: "fruits",
+//     inStock: true,
+// };
+// function printProduct({name, price, category, inStock}){
+//     console.log(`Название продукта: ${name}`);
+//     console.log(`Цена: ${price}`);
+//     console.log(`Категория: ${category}`);
+//     console.log(`В наличии: ${inStock}`);
+// }
+// printProduct(product);
+
+// console.log("Spread для массивов");
+// const arr1 = [1, 2, 3];
+// const arr2 = [4, 5, 6]
+
+// const combined = [...arr1, ...arr2];
+// console.log("Объединённый массив:", combined);
+
+// const copy = [...arr1];
+// console.log("Копия массива:", copy);
+
+// const extented = [0, ...arr1, 7 , 8];
+// console.log("Расширенный массив:", extented);
+
+// console.log("Spread для объектов");
+// const person = { 
+//     name: "Ivan",
+//     age: 30,
+// };
+
+// const address = {
+//     city: "Санкт-Петербург",
+//     street: "Невский проспект",
+// };
+
+// const fullInfo = {...person, ...address};
+// console.log("Полная информация:", fullInfo);
+
+// const personCopy = { ...person };
+// console.log("Копия объектов:", personCopy);
+
+// const updated = {...person, age: 31, occupation: "Developer"};
+// console.log("Обновленный объект:", updated);
+
+// console.log("Rest оператор");
+// function sum(...numbers){
+//     return numbers.reduce((total, num) => total + num, 0);
+// }
+// console.log("Сумма 1,2,3:", sum(1,2,3));
+// console.log("Сумма 1,2,3,4,5:", sum(1, 2, 3, 4, 5));
+
+// const numbers = [10, 20, 30, 40, 50];
+// const [first, second, ...rest] = numbers;
+// console.log("Первое число:", first);
+// console.log("Второе число:", second);
+// console.log("Остальные числа:", rest);
+
+const a = [1,2,3,4,5];
+const b = [6,7,8,9,];
+const c = [...a, ...b];
+function findMax(...numbers){
+    return Math.max(...numbers);
 }
-printProduct(product);
+const obj1 = {
+    type: "def",
+    rare: "common"
+} ;
+const obj2 = {
+    pattern: 0.1
+};
+const obj3 = {...obj1, ...obj2};
