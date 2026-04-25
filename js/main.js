@@ -109,17 +109,37 @@
 // console.log("Второе число:", second);
 // console.log("Остальные числа:", rest);
 
-const a = [1,2,3,4,5];
-const b = [6,7,8,9,];
-const c = [...a, ...b];
-function findMax(...numbers){
-    return Math.max(...numbers);
-}
-const obj1 = {
-    type: "def",
-    rare: "common"
-} ;
-const obj2 = {
-    pattern: 0.1
-};
-const obj3 = {...obj1, ...obj2};
+// const a = [1,2,3,4,5];
+// const b = [6,7,8,9,];
+// const c = [...a, ...b];
+// function findMax(...numbers){
+//     return Math.max(...numbers);
+// }
+// const obj1 = {
+//     type: "def",
+//     rare: "common"
+// } ;
+// const obj2 = {
+//     pattern: 0.1
+// };
+// const obj3 = {...obj1, ...obj2};
+
+// import {greet, add, PI} from "./utils.js";
+
+// console.log("Modules");
+// console.log(greet("Alexey"));
+// console.log("5 + 3 =", add(5,3));
+// console.log("PI:", PI);
+
+// import { multiply as умножить } from "./utils.js";
+// console.log("4 * 7 =", умножить(4, 7));
+
+// import * as Utils from "./utils.js";
+// console.log(Utils.greet("Maria"));
+// console.log("Multiply:", Utils.multiply(3,9));
+
+
+import * as Math from "./math.js";
+console.log(Math.E);
+console.log(Math.square(2));
+console.log(Math.cube(3));
